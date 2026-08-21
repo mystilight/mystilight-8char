@@ -11,8 +11,9 @@ https://8char.space
 
 ~~https://space.bilibili.com/3546581452196143~~ 因工作原因不做自媒体
 
-作者咸鱼可买UI源码，使用UNIAPP开发，欢迎需要的朋友购买
-https://www.goofish.com/item?spm=a21ybx.personal.feeds.1.62166ac2F6cssC&id=1076098694797&categoryId=50023914
+可买UI源码，使用UNIAPP开发，欢迎需要的朋友可咸鱼购买：299一套完整源码，允许商业使用，娱乐使用，闭源发布等。
+
+作者咸鱼链接：https://www.goofish.com/item?spm=a21ybx.personal.feeds.1.62166ac2F6cssC&id=1076098694797&categoryId=50023914
 
 ## 功能特性
 
