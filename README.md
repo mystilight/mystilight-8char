@@ -7,9 +7,12 @@ https://8char.space
 页面预览
 <img width="309" height="669" alt="image" src="https://github.com/user-attachments/assets/c8848720-6c57-41b1-bd98-3872106f8b20" />
 
-作者B站账号：玄烛排盘，人气低迷求关注~
+~~作者B站账号：玄烛排盘，人气低迷求关注~~ 
 
-https://space.bilibili.com/3546581452196143
+~~https://space.bilibili.com/3546581452196143~~ 因工作原因不做自媒体
+
+作者咸鱼可买UI源码，使用UNIAPP开发，欢迎需要的朋友购买
+https://www.goofish.com/item?spm=a21ybx.personal.feeds.1.62166ac2F6cssC&id=1076098694797&categoryId=50023914
 
 ## 功能特性
 
